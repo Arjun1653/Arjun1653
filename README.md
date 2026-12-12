@@ -1,9 +1,7 @@
 <h1 align="center">Hey, I'm Arjun 👋</h1>
 
 <p align="center">
-  Building AI agents, computer vision pipelines, and full-stack systems.
-  <br/>
-  Currently going deep on distributed systems.
+  I build full-stack apps, distributed systems, and applied ML tools.
 </p>
 
 <p align="center">
@@ -13,11 +11,15 @@
 
 ---
 
-###  Currently building
+### Project highlights
 
-**[Nimbus](https://github.com/Arjun1653/Nimbus)** — a self-hosted mini cloud platform built from first principles: a custom durable key-value storage engine, Raft-based consensus, container orchestration, an observability pipeline, and an AI ops agent that diagnoses and remediates cluster problems on its own. Each layer is built from scratch, not wired together from existing infra tools.
+**Daybreak** is my latest project, a local job-search dashboard for students and early-career engineers in India. It pulls technical openings from employer career pages, explains matches using pay, location, and experience requirements, and tracks applications and employer replies. Application submissions require review and approval. Built with Django, PostgreSQL, Celery, Redis, and Playwright. [View Daybreak](https://github.com/Arjun1653/daybreak-job-tracker)
 
-###  What I work with
+**LoveWiz** is a matrimony platform with matchmaking, real-time chat, and a CRM with separate dashboards for admins, franchises, collectors, and vendors. A shared Django REST API serves the React and TypeScript web apps and the Flutter mobile app, with PostgreSQL for storage and Redis for WebSocket chat. [View LoveWiz](https://github.com/Arjun1653/Lovewiz)
+
+**Nimbus** is a self-hosted cloud platform I'm building in Go. Its completed storage engine uses a B-tree index and a checksummed write-ahead log, with crash recovery verified in a demo. Raft consensus is the next milestone, with container orchestration, observability, and AI operations planned for later phases. [View Nimbus](https://github.com/Arjun1653/Nimbus) · [Milestone tracker](https://github.com/Arjun1653/Nimbus/blob/main/docs/STATUS.md)
+
+### What I work with
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-1F2A44?style=flat&logo=python&logoColor=white"/>
@@ -36,18 +38,17 @@
   <img src="https://img.shields.io/badge/Redis-1F2A44?style=flat&logo=redis&logoColor=white"/>
 </p>
 
-### 📌 Featured projects
+### More projects
 
 | Project | What it is |
 |---|---|
-| **[Nimbus](https://github.com/Arjun1653/Nimbus)** | Self-hosted mini cloud platform — custom storage engine, Raft consensus, container orchestration, observability, and an AI ops agent, built from first principles |
-| **[autonomous-coding-agent](https://github.com/Arjun1653/autonomous-coding-agent)** | A self-correcting, agentic coding system that writes, debugs, tests, reviews, and iteratively fixes code — hybrid Claude + local Qwen2.5-Coder model routing, Docker-sandboxed execution |
-| **[hardware-object-detection-yolo](https://github.com/Arjun1653/hardware-object-detection-yolo)** | Real-time YOLOv8 detection for small hardware parts (bolts, nuts, washers) — 0.983 mAP@50 on the trained model |
-| **[Broke-No-More-App](https://github.com/Arjun1653/Broke-No-More-App)** | Offline-first Android expense tracker with Gemini-powered bank-SMS parsing and SQLite storage |
-| **[Algorhythm](https://github.com/Arjun1653/Algorhythm)** | Flutter DSA practice companion — spaced repetition, roadmap tracking, streaks, fully offline |
-| **[Cat-Tracker](https://github.com/Arjun1653/Cat-Tracker)** | A web app built to track and manage CAT 2026 exam prep |
-
-
+| **[CAT 2026 Prep Tracker](https://github.com/Arjun1653/Cat-Tracker)** | Local Flask and SQLite app for planning CAT prep, logging practice and mock exams, and analyzing mistakes and syllabus gaps. |
+| **[Algorhythm](https://github.com/Arjun1653/Algorhythm)** | Offline-first Flutter app for data structures and algorithms practice, with spaced repetition, the Striver A2Z roadmap, and streak tracking. |
+| **[Autonomous Coding Agent](https://github.com/Arjun1653/autonomous-coding-agent)** | Coding agent that uses Claude and local Qwen2.5-Coder to write, review, test, and revise code, with Docker-sandboxed execution. |
+| **[BrokeNoMore for Android](https://github.com/Arjun1653/Broke-No-More-App)** | Offline-capable Flutter expense tracker with Gemini-assisted bank SMS import, wallet budgets, and SQLite storage. |
+| **[BrokeNoMore for PC](https://github.com/Arjun1653/BrokeNoMore)** | Local Flask finance dashboard with ML-based expense categorization, wallet tracking, and budget insights. |
+| **[Hardware Object Detection](https://github.com/Arjun1653/hardware-object-detection-yolo)** | YOLOv8 detection for screws, bolts, nuts, and washers. The best reported model scores 0.732 mAP50 and 0.500 mAP50–95. |
+| **[Halo CME Detection](https://github.com/Arjun1653/Halo-CME-Detection)** | Notebook project on identifying halo coronal mass ejections from Aditya-L1 particle data. |
 
 ---
 

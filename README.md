@@ -15,6 +15,8 @@
 
 **Daybreak** is my latest project, a local job-search dashboard for students and early-career engineers in India. It pulls technical openings from employer career pages, explains matches using pay, location, and experience requirements, and tracks applications and employer replies. Application submissions require review and approval. Built with Django, PostgreSQL, Celery, Redis, and Playwright. [View Daybreak](https://github.com/Arjun1653/daybreak-job-tracker)
 
+**LoveWiz** is a matrimony platform with matchmaking, real-time chat, and role-based CRM dashboards for admins, franchises, collectors, and vendors. A shared Django REST API serves the React web apps and Flutter mobile app. The source repository is private due to a credential exposure.
+
 **Nimbus** is a self-hosted cloud platform I'm building in Go. Its completed storage engine uses a B-tree index and a checksummed write-ahead log, with crash recovery verified in a demo. Raft consensus is the next milestone, with container orchestration, observability, and AI operations planned for later phases. [View Nimbus](https://github.com/Arjun1653/Nimbus) · [Milestone tracker](https://github.com/Arjun1653/Nimbus/blob/main/docs/STATUS.md)
 
 ### What I work with

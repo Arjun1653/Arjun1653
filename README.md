@@ -1,57 +1,38 @@
-<h1 align="center">Hey, I'm Arjun 👋</h1>
+# Arjun Padewar
 
-<p align="center">
-  I build full-stack apps, distributed systems, and applied ML tools.
-</p>
+I build full-stack applications, distributed systems, and applied ML tools.
 
-<p align="center">
-  <a href="mailto:arjunpadewar1@gmail.com"><img src="https://img.shields.io/badge/Email-arjunpadewar1%40gmail.com-1F2A44?style=flat&logo=gmail&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/arjun-padewar"><img src="https://img.shields.io/badge/LinkedIn-Arjun%20Padewar-1F2A44?style=flat&logo=linkedin&logoColor=white"/></a>
-</p>
+**Open to software engineering and ML engineering internships** · India  
+[Email](mailto:arjunpadewar1@gmail.com) · [LinkedIn](https://linkedin.com/in/arjun-padewar)
 
----
+## Featured projects
 
-### Project highlights
+### [Nimbus](https://github.com/Arjun1653/Nimbus) · Distributed systems
 
-**Daybreak** is my latest project, a local job-search dashboard for students and early-career engineers in India. It pulls technical openings from employer career pages, explains matches using pay, location, and experience requirements, and tracks applications and employer replies. Application submissions require review and approval. Built with Django, PostgreSQL, Celery, Redis, and Playwright. [View Daybreak](https://github.com/Arjun1653/daybreak-job-tracker)
+A self-hosted cloud platform with a Go key-value store, a checksummed write-ahead log, Raft consensus, a Docker scheduler, and a React dashboard for metrics and logs. In a three-node demo on one Docker host, killing the leader triggered re-election and rescheduling. The cluster restored all three workload replicas, and a mock-provider incident report survived a monitor restart. Live Claude verification is pending. [Failover results and milestones](https://github.com/Arjun1653/Nimbus/blob/main/docs/STATUS.md)
 
-**LoveWiz** is a matrimony platform with matchmaking, real-time chat, and role-based CRM dashboards for admins, franchises, collectors, and vendors. A shared Django REST API serves the React web apps and Flutter mobile app. The source repository is private due to a credential exposure.
+### [Daybreak](https://github.com/Arjun1653/daybreak-job-tracker) · Full-stack engineering
 
-**Nimbus** is a self-hosted cloud platform I'm building in Go. Its completed storage engine uses a B-tree index and a checksummed write-ahead log, with crash recovery verified in a demo. Raft consensus is the next milestone, with container orchestration, observability, and AI operations planned for later phases. [View Nimbus](https://github.com/Arjun1653/Nimbus) · [Milestone tracker](https://github.com/Arjun1653/Nimbus/blob/main/docs/STATUS.md)
+A local job-search dashboard for students and early-career engineers in India. Scheduled scans collect openings from employer career pages. The shortlist explains matches using skills, pay, location, and eligibility. Optional local Ollama helps choose search queries and review ambiguous postings. For supported forms, applicants approve the résumé and answers before Playwright submits them. Daybreak records each attempt and blocks retries when delivery is uncertain. Built with Django, PostgreSQL, Celery, Redis, Playwright, and Docker Compose. [Demo screenshot](https://github.com/Arjun1653/daybreak-job-tracker/blob/main/docs/images/opportunity-inbox.png)
 
-### What I work with
+### [Autonomous Coding Agent](https://github.com/Arjun1653/autonomous-coding-agent) · Developer tools
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-1F2A44?style=flat&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Go-1F2A44?style=flat&logo=go&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dart-1F2A44?style=flat&logo=dart&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TypeScript-1F2A44?style=flat&logo=typescript&logoColor=white"/>
-  <br/>
-  <img src="https://img.shields.io/badge/Django-1F2A44?style=flat&logo=django&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-1F2A44?style=flat&logo=react&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flutter-1F2A44?style=flat&logo=flutter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-1F2A44?style=flat&logo=pytorch&logoColor=white"/>
-  <br/>
-  <img src="https://img.shields.io/badge/Docker-1F2A44?style=flat&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-1F2A44?style=flat&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-1F2A44?style=flat&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-1F2A44?style=flat&logo=redis&logoColor=white"/>
-</p>
+A Python coding agent with terminal and browser interfaces. It inspects repositories, applies patches, and runs tests, static analysis, and model review. Failed checks can trigger a bounded fix-and-retest loop. It routes routine work to Qwen2.5-Coder through Ollama and selected reviews to Claude, with prompt caching for both providers.
 
-### More projects
+## More projects
 
-| Project | What it is |
-|---|---|
-| **[CAT 2026 Prep Tracker](https://github.com/Arjun1653/Cat-Tracker)** | Local Flask and SQLite app for planning CAT prep, logging practice and mock exams, and analyzing mistakes and syllabus gaps. |
-| **[Algorhythm](https://github.com/Arjun1653/Algorhythm)** | Offline-first Flutter app for data structures and algorithms practice, with spaced repetition, the Striver A2Z roadmap, and streak tracking. |
-| **[Autonomous Coding Agent](https://github.com/Arjun1653/autonomous-coding-agent)** | Coding agent that uses Claude and local Qwen2.5-Coder to write, review, test, and revise code, with Docker-sandboxed execution. |
-| **[BrokeNoMore for Android](https://github.com/Arjun1653/Broke-No-More-App)** | Offline-capable Flutter expense tracker with Gemini-assisted bank SMS import, wallet budgets, and SQLite storage. |
-| **[BrokeNoMore for PC](https://github.com/Arjun1653/BrokeNoMore)** | Local Flask finance dashboard with ML-based expense categorization, wallet tracking, and budget insights. |
-| **[Hardware Object Detection](https://github.com/Arjun1653/hardware-object-detection-yolo)** | YOLOv8 detection for screws, bolts, nuts, and washers. The best reported model scores 0.732 mAP50 and 0.500 mAP50–95. |
-| **[Halo CME Detection](https://github.com/Arjun1653/Halo-CME-Detection)** | Notebook project on identifying halo coronal mass ejections from Aditya-L1 particle data. |
+| Project | What I built or contributed |
+| --- | --- |
+| **LoveWiz** · Private repository | Matrimony platform with matchmaking, real-time chat, and role-based CRM dashboards for admins, franchises, collectors, and vendors. A shared Django REST API serves the React web apps and Flutter mobile client. |
+| **[Hardware Object Detection](https://github.com/Arjun1653/hardware-object-detection-yolo)** | YOLOv8 detects bolts, screws, nuts, and washers in images or webcam feeds. The documented YOLOv8s run reached **0.732 mAP50** and **0.500 mAP50–95** on the validation set. |
+| **[CAT 2026 Prep Tracker](https://github.com/Arjun1653/Cat-Tracker)** | Flask and SQLite study planner that turns unfinished topics into daily targets, tracks practice and mock exams, and shows mistakes and syllabus gaps. |
+| **[Algorhythm](https://github.com/Arjun1653/Algorhythm/tree/main/algorhythm)** | Offline-first Flutter app for data structures and algorithms practice, with spaced repetition, the Striver A2Z roadmap, and streak tracking. |
+| **[BrokeNoMore](https://github.com/Arjun1653/Broke-No-More-App)** | Flutter and SQLite Android expense tracker with wallet budgets, reviewable SMS imports, and JSON import from its Flask desktop companion. The desktop app uses scikit-learn for spending insights and local Ollama for expense categorization. |
+| **[Halo CME Detection](https://github.com/Arjun1653/Halo-CME-Detection)** | Explored halo coronal mass ejection detection in a notebook using Aditya-L1 particle data. Contributed [labeled data](https://github.com/prajakta2005/CME_Prediction/commit/08d207a5373795d5c71eb531ecfd1c124cd4dfce) to the team project. |
 
----
+## Technical skills
 
-<p align="center">
-  <sub>📍 India &nbsp;·&nbsp; open to SDE / ML engineering internship opportunities</sub>
-</p>
+**Languages** · Python, Go, TypeScript, Dart  
+**Web and mobile** · Django, Flask, React, Flutter  
+**Data and infrastructure** · PostgreSQL, SQLite, Redis, Celery, Docker  
+**Applied ML** · PyTorch, YOLOv8, scikit-learn, Ollama
